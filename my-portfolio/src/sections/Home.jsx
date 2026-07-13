@@ -138,7 +138,7 @@ shadow-lg hover:scale-105 transition-all "
 
 
 >View My Work</a>
-<a href="/Resume.pdf"
+<a href="/Res_ume.pdf"
  download
 className="px-6 py-3 rounded-full text-lg font-medium text-black bg-white hover:bg-gray-200 shadow-lg hover:scale-105 transition-all"
 >My Resume</a>
